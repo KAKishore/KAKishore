@@ -38,6 +38,7 @@ Hi, I'm Kumari Amita Kishore, a cybersecurity graduate student at Western Govern
 | CompTIA | CompTIA CySA+ |
 | ISC2 | Certified in Cybersecurity (CC) |
 | AWS | AWS Certified AI Practitioner (AIF-C01) |
+| AWS | AWS Certified Cloud Practitioner (CLF-C02) |
 
 
 ### 🎯 Certification Roadmap
