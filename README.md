@@ -14,15 +14,14 @@
 
 > *"Driven by curiosity, inspired by learning, grounded in kindness, and guided by focus."*
 
-Hi, I'm Kumari Amita Kishore, a cybersecurity graduate student at Western Governors University (WGU), passionate about threat detection, security investigations, and incident response, with a strong interest in strengthening defensive security through hands-on learning and practical problem-solving.
+Hi, I'm Kumari Amita Kishore, a cybersecurity graduate student at Western Governors University (WGU) and a WiCyS–SANS Security Training Scholarship recipient, passionate about defensive security, threat detection, and incident response.
 
-- 🎓 **Advanced Cybersecurity Training:** SANS × WiCyS Scholar (2025–2026), with intensive hands-on training in attack simulations, threat analysis, incident handling, and practical security labs.
-- 🏦 **Background:** Former banking professional bringing analytical thinking and attention to detail to cybersecurity.
+- 🛡️ **Practical Experience:** Intrusion Analyst Intern at Cybersecurity Reach Foundation | Threat Triage, Investigation & Reporting.
 - 🎯 **Career Focus:** Security Operations • Threat Detection • Incident Response • Threat Hunting
-- 🛡️ **Hands-On Practice:** Exploring SOC operations through home labs, log analysis, and security investigations.
-- ☁️ **Cloud Security:** Exploring AWS & Azure through hands-on cloud security and IAM labs.
-- 🚩 **CTF Enthusiast:** SANS NetWars • SkillBit (formerly MetaCTF) • National Cyber League (NCL)
-- 🌱 **Learning Approach:** Practice consistently, investigate how things work, document findings, and continuously improve.
+- 🔬 **Hands-On Learning:** SOC home labs, cloud security, security automation, and CTF challenges.
+- 🤝 **Community Leadership:** Director of Technical Engagement & Community Learning at WiCyS – WGU Student Chapter.
+- 🌱 **Professional Development:** Mentee in the WiCyS Professional Mentorship Program, sponsored by Okta (2026–2027).
+- 🏦 **Background:** Former banking professional bringing analytical thinking and attention to detail to cybersecurity.
 
 ---
 
