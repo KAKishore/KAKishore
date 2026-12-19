@@ -207,6 +207,9 @@ Strengthening cybersecurity skills through CTFs, hands-on challenges, and practi
 
 ☁️ Azure & Cloud Security · 🛡️ SOC Detection Engineering · 🐍 Python for Security Automation · 🔎 Threat Hunting
 
+## 🎓 Master's Program – Course Notes
+
+- WGU D488: Cybersecurity Architecture and Engineering (Private Repository)
 
 
 ## 🌐 Community Involvement
